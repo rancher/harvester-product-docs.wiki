@@ -10,7 +10,7 @@ This table maps topic locations between the Harvester and SUSE Virtualization do
 | Getting Started | Deploy a Single-Node Cluster | Introduction | Deploy a Single-Node Cluster |
 | Getting Started | Glossary | Introduction | Glossary |
 | Getting Started | Document Conventions | Introduction | Document Conventions |
-| N/A | Air Gapped Environment | Installation and Setup | Air-Gapped Environment |
+| - | Air Gapped Environment | Installation and Setup | Air-Gapped Environment |
 | Installation | Hardware and Network Requirements | Installation and Setup | Hardware and Network Requirements |
 | Installation | ISO Installation | Installation and Setup > Installation Methods | ISO Installation |
 | Installation | USB Installation | Installation and Setup > Installation Methods | USB Installation |
@@ -101,3 +101,27 @@ This table maps topic locations between the Harvester and SUSE Virtualization do
 | Advanced | Harvester Cluster Pod Security Standard Setting | Security and Resilience | Cluster Pod Security Standards |
 | Advanced | RWX Network | Networking | RWX Network |
 | Advanced | Installing Additional Software | Cluster Management | Installing Additional Software |
+| Rancher Integration | Rancher Integration | ? | ? |
+| Rancher Integration | Virtualization Management | ? | ? |
+| Rancher Integration > Harvester Node Driver | Harvester Node Driver | ? | ? |
+| Rancher Integration > Harvester Node Driver | Creating an RKE2 Kubernetes Cluster | ? | ? |
+| Rancher Integration > Harvester Node Driver | Creating an K3s Kubernetes Cluster | ? | ? |
+| Rancher Integration | Harvester Cloud Provider | ? | ? |
+| Rancher Integration | Harvester CSI Driver | ? | ? |
+| Rancher Integration | Resource Quotas | ? | ? |
+| Rancher Integration | Rancher Terraform | ? | ? |
+| Rancher Integration | Import Existing Cluster built on Harvester VM | ? | ? |
+| Rancher Integration | Harvester UI Extension | ? | ? |
+| Rancher Integration | Rancher RBAC | ? | ? |
+| Rancher Integration | Guest Cluster using KubeOVN Networks | ? | ? |
+| Rancher Integration | Bare-Metal Workloads | ? | ? |
+| - | Harvester Terraform Provider | ? | ? |
+| Troubleshooting | Installation | ? | ? |
+| Troubleshooting | Harvester | ? | ? |
+| Troubleshooting | Rancher | ? | ? |
+| Troubleshooting | Operating System | ? | ? |
+| Troubleshooting | Monitoring | ? | ? |
+| Troubleshooting | Logging | ? | ? |
+| Troubleshooting | VM | ? | ? |
+| - | FAQ | ? | ? |
+| Development Guides | Add-on Development Guide | ? | ? |
