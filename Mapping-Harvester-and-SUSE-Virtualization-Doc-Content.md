@@ -59,3 +59,45 @@ This table maps topic locations between the Harvester and SUSE Virtualization do
 | Volume Management | Storage Migration | Storage | Storage Migration |
 | Image Management | Upload Images | Virtual Machines > Virtual Machine Images | Upload Images |
 | Image Management | Image Security | Virtual Machines > Virtual Machine Images | Image Security |
+| Networking | Cluster Network | Networking | Cluster Network |
+| Networking | VM Network | Networking | VM Network |
+| Networking | Harvester Network Deep Dive | Networking | Network Deep Dive |
+| Networking | Load Balancer | Networking | Load Balancer |
+| Networking | IP Pool | Networking | IP Pool |
+| Networking | Harvester Network Best Practice | Networking | Networking Best Practices |
+| Networking | Virtual Private Cloud (VPC) | Networking | Virtual Private Cloud (VPC) |
+| Networking | Kube-OVN Virtual Machine Isolation | Networking | Virtual Machine Isolation |
+| Networking | VPC NAT Gateway | Networking | VPC NAT Gateway |
+| Networking | HostNetwork Configuration and Underlay Selection | Networking | Host Network Configuration and Underlay Selection |
+| Networking | Host Network Security | Networking | Host Network Security |
+| Networking | Pure Underlay Networking | Networking | Pure Underlay Networking |
+| - | Logging | Observability | Logging |
+| Monitoring | Monitoring | Observability | Monitoring |
+| Monitoring | Calculation of Resource Metrics | - | - |
+| Advanced | Settings | Installation and Setup > Configuration | Settings |
+| Advanced | StorageClass | Storage | StorageClass |
+| Advanced | Third-Party Storage Support | Storage | Third-Party Storage Support |
+| Advanced | Storage Network | Networking | Storage Network |
+| Advanced | Add-ons | Add-ons | Add-ons |
+| Advanced > Available Addons | PCI Devices | Add-ons | PCI Devices Controller |
+| Advanced > Available Addons | VM Import | Add-ons | VM Import Controller |
+| Advanced > Available Addons | Harvester Seeder | Add-ons | Seeder |
+| Advanced > Available Addons | Rancher Manager (Experimental) | Add-ons | Rancher vCluster |
+| Advanced > Available Addons | NVIDIA Driver Toolkit | Add-ons | NVIDIA Driver Toolkit |
+| Advanced > Available Addons | Managed DHCP (Experimental) | Add-ons | VM DHCP Controller |
+| Advanced > Available Addons | Local Storage Support | Add-ons | CSI Driver LVM |
+| Advanced > Available Addons | Kube-OVN Operator (Experimental) | Add-ons | Kube-OVN Operator |
+| Advanced > Available Addons | Virtual Machine Auto Balance | Add-ons | Virtual Machine Auto Balance |
+| Advanced > Available Addons | SUSE Observability Agent (Experimental) | Add-ons | SUSE Observability Agent |
+| Advanced > Available Addons | Upgrade Manager (Experimental) | Add-ons | Upgrade Manager |
+| Advanced | Single-Node Clusters | Installation and Setup | Single-Node Clusters |
+| Advanced | Custom SUSE VM Images | Virtual Machines > Virtual Machine Images | Custom SUSE Virtual Machine Images |
+| Advanced | Witness Node | Hosts | Witness Node |
+| Advanced | vGPU Support | Hosts | vGPU Support |
+| Advanced | CloudInit CRD | Installation and Setup > Configuration | CloudInit CRD |
+| Advanced | Longhorn V2 Data Engine | Storage | Longhorn V2 Data Engine |
+| Advanced | VM Migration Network | Networking | VM Migration Network |
+| Advanced | Filter out and auto provision disks | Storage | Disk Filtering and Automatic Provisioning |
+| Advanced | Harvester Cluster Pod Security Standard Setting | Security and Resilience | Cluster Pod Security Standards |
+| Advanced | RWX Network | Networking | RWX Network |
+| Advanced | Installing Additional Software | Cluster Management | Installing Additional Software |
