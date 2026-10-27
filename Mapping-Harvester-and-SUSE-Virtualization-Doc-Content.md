@@ -101,27 +101,27 @@ This table maps topic locations between the Harvester and SUSE Virtualization do
 | Advanced | Harvester Cluster Pod Security Standard Setting | Security and Resilience | Cluster Pod Security Standards |
 | Advanced | RWX Network | Networking | RWX Network |
 | Advanced | Installing Additional Software | Cluster Management | Installing Additional Software |
-| Rancher Integration | Rancher Integration | ? | ? |
-| Rancher Integration | Virtualization Management | ? | ? |
-| Rancher Integration > Harvester Node Driver | Harvester Node Driver | ? | ? |
-| Rancher Integration > Harvester Node Driver | Creating an RKE2 Kubernetes Cluster | ? | ? |
-| Rancher Integration > Harvester Node Driver | Creating an K3s Kubernetes Cluster | ? | ? |
-| Rancher Integration | Harvester Cloud Provider | ? | ? |
-| Rancher Integration | Harvester CSI Driver | ? | ? |
-| Rancher Integration | Resource Quotas | ? | ? |
-| Rancher Integration | Rancher Terraform | ? | ? |
-| Rancher Integration | Import Existing Cluster built on Harvester VM | ? | ? |
-| Rancher Integration | Harvester UI Extension | ? | ? |
-| Rancher Integration | Rancher RBAC | ? | ? |
-| Rancher Integration | Guest Cluster using KubeOVN Networks | ? | ? |
-| Rancher Integration | Bare-Metal Workloads | ? | ? |
-| - | Harvester Terraform Provider | ? | ? |
-| Troubleshooting | Installation | ? | ? |
-| Troubleshooting | Harvester | ? | ? |
-| Troubleshooting | Rancher | ? | ? |
-| Troubleshooting | Operating System | ? | ? |
-| Troubleshooting | Monitoring | ? | ? |
-| Troubleshooting | Logging | ? | ? |
-| Troubleshooting | VM | ? | ? |
-| - | FAQ | ? | ? |
-| Development Guides | Add-on Development Guide | ? | ? |
+| Rancher Integration | Rancher Integration | Integrations > Rancher Integration | SUSE Rancher Prime Integration |
+| Rancher Integration | Virtualization Management | Integrations > Rancher Integration | Virtualization Management |
+| Rancher Integration > Harvester Node Driver | Harvester Node Driver | Integrations > Rancher Integration > Node Driver | Harvester Node Driver |
+| Rancher Integration > Harvester Node Driver | Creating an RKE2 Kubernetes Cluster | Integrations > Rancher Integration > Node Driver | Creating an RKE2 Kubernetes Cluster |
+| Rancher Integration > Harvester Node Driver | Creating a K3s Kubernetes Cluster | Integrations > Rancher Integration > Node Driver | Creating a K3s Kubernetes Cluster |
+| Rancher Integration | Harvester Cloud Provider | Integrations > Rancher Integration | Harvester Cloud Provider |
+| Rancher Integration | Harvester CSI Driver | Integrations > Rancher Integration | Harvester CSI Provider |
+| Rancher Integration | Resource Quotas | Integrations > Rancher Integration | Resource Quotas |
+| Rancher Integration | Rancher Terraform | Integrations > Rancher Integration | Rancher Terraform |
+| Rancher Integration | Import Existing Cluster built on Harvester VM | Integrations > Rancher Integration | Import a Cluster Built on a SUSE Virtualization VM |
+| Rancher Integration | Harvester UI Extension | Integrations > Rancher Integration | Harvester UI Extension |
+| Rancher Integration | Rancher RBAC | Integrations > Rancher Integration | Rancher Role-Based Access Control |
+| Rancher Integration | Guest Cluster using KubeOVN Networks | Integrations > Rancher Integration | Underlay and Overlay Networking for Guest Clusters |
+| Rancher Integration | Bare-Metal Workloads | Integrations > Rancher Integration | Bare-Metal Workloads |
+| - | Harvester Terraform Provider | Integrations | Terraform Provider |
+| Troubleshooting | Installation | Troubleshooting | Installation Issues |
+| Troubleshooting | Harvester | Troubleshooting | Cluster Issues |
+| Troubleshooting | Rancher | Troubleshooting | SUSE Rancher Prime Issues |
+| Troubleshooting | Operating System | Troubleshooting | Operating System Issues |
+| Troubleshooting | Monitoring | Troubleshooting | Monitoring Issues |
+| Troubleshooting | Logging | Troubleshooting | Logging Issues |
+| Troubleshooting | VM | Troubleshooting | Virtual Machine Issues |
+| - | FAQ | Troubleshooting | FAQ |
+| Development Guides | Add-on Development Guide | Developer Content | Add-on Development Guide |
