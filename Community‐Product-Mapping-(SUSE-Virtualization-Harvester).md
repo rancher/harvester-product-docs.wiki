@@ -6,13 +6,13 @@ The following table contains information about content added to and excluded fro
 | [1162](https://github.com/harvester/docs/pull/1162) | | PR Open |
 | [1161](https://github.com/harvester/docs/pull/1161) | | PR Open |
 | [1160](https://github.com/harvester/docs/pull/1160) | [350](https://github.com/rancher/harvester-product-docs/pull/350) | |
-| [1159](https://github.com/harvester/docs/pull/1159) | | Need to find if ported or not |
+| [1159](https://github.com/harvester/docs/pull/1159) | To be but later | Contains `v1.10` changes |
 | [1158](https://github.com/harvester/docs/pull/1158) | | PR Open |
 | [1157](https://github.com/harvester/docs/pull/1157) | | PR Open |
 | [1156](https://github.com/harvester/docs/pull/1156) | [348](https://github.com/rancher/harvester-product-docs/pull/348) | |
-| [1155](https://github.com/harvester/docs/pull/1155) | | Need to find if ported or not |
+| [1155](https://github.com/harvester/docs/pull/1155) | N/A | Contains workflow update |
 | [1154](https://github.com/harvester/docs/pull/1154) | [350](https://github.com/rancher/harvester-product-docs/pull/350) | |
-| [1153](https://github.com/harvester/docs/pull/1153) | | Need to find if ported or not |
-| [1152](https://github.com/harvester/docs/pull/1152) | | Need to find if ported or not |
-| [1151](https://github.com/harvester/docs/pull/1151) | | Need to find if ported or not |
+| [1153](https://github.com/harvester/docs/pull/1153) | N/A | Contains workflow update |
+| [1152](https://github.com/harvester/docs/pull/1152) | N/A | PR closed |
+| [1151](https://github.com/harvester/docs/pull/1151) | N/A | Not needed |
 | [1150](https://github.com/harvester/docs/pull/1150) | [342](https://github.com/rancher/harvester-product-docs/pull/342) | |
