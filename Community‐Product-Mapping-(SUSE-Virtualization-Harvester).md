@@ -17,3 +17,4 @@ The following table contains information about content added to and excluded fro
 | [1152](https://github.com/harvester/docs/pull/1152) | N/A | PR closed |
 | [1151](https://github.com/harvester/docs/pull/1151) | N/A | Not needed |
 | [1150](https://github.com/harvester/docs/pull/1150) | [342](https://github.com/rancher/harvester-product-docs/pull/342) | |
+| [1106](https://github.com/harvester/docs/pull/1106) | | To be |
