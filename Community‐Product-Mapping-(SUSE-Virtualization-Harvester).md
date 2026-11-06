@@ -2,7 +2,7 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1169](https://github.com/harvester/docs/pull/1169) | | PR Open |
+| [1169](https://github.com/harvester/docs/pull/1169) | To be | |
 | [1168](https://github.com/harvester/docs/pull/1168) | | PR Open |
 | [1167](https://github.com/harvester/docs/pull/1167) | | PR Open |
 | [1166](https://github.com/harvester/docs/pull/1166) | | PR Open |
