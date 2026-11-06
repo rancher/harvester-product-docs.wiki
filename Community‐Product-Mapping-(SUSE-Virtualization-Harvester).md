@@ -2,6 +2,11 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
+| [1169](https://github.com/harvester/docs/pull/1169) | | PR Open |
+| [1168](https://github.com/harvester/docs/pull/1168) | | PR Open |
+| [1167](https://github.com/harvester/docs/pull/1167) | | PR Open |
+| [1166](https://github.com/harvester/docs/pull/1166) | | PR Open |
+| [1165](https://github.com/harvester/docs/pull/1165) | | PR Open |
 | [1164](https://github.com/harvester/docs/pull/1164) | [356](https://github.com/rancher/harvester-product-docs/pull/356) | |
 | [1163](https://github.com/harvester/docs/pull/1163) | | PR Open |
 | [1162](https://github.com/harvester/docs/pull/1162) | | PR Open |
