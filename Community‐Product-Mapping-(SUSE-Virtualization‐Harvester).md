@@ -4,7 +4,7 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1172](https://github.com/harvester/docs/pull/1172) | | PR Open |
 | [1171](https://github.com/harvester/docs/pull/1171) | | PR Open |
-| [1170](https://github.com/harvester/docs/pull/1170) | | PR Open |
+| [1170](https://github.com/harvester/docs/pull/1170) | To be | |
 | [1169](https://github.com/harvester/docs/pull/1169) | To be | |
 | [1168](https://github.com/harvester/docs/pull/1168) | | PR Open |
 | [1167](https://github.com/harvester/docs/pull/1167) | | PR Open |
