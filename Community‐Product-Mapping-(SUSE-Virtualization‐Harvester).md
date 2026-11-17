@@ -4,11 +4,11 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1175](https://github.com/harvester/docs/pull/1175) | | PR Open |
 | [1174](https://github.com/harvester/docs/pull/1174) | | PR Open |
-| [1173](https://github.com/harvester/docs/pull/1173) | To be | |
+| [1173](https://github.com/harvester/docs/pull/1173) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
 | [1172](https://github.com/harvester/docs/pull/1172) | | PR Open |
-| [1171](https://github.com/harvester/docs/pull/1171) | | To be |
-| [1170](https://github.com/harvester/docs/pull/1170) | To be | |
-| [1169](https://github.com/harvester/docs/pull/1169) | To be | |
+| [1171](https://github.com/harvester/docs/pull/1171) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
+| [1170](https://github.com/harvester/docs/pull/1170) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
+| [1169](https://github.com/harvester/docs/pull/1169) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
 | [1168](https://github.com/harvester/docs/pull/1168) | | PR Open |
 | [1167](https://github.com/harvester/docs/pull/1167) | | PR Open |
 | [1166](https://github.com/harvester/docs/pull/1166) | | PR Open |
@@ -28,4 +28,4 @@ The following table contains information about content added to and excluded fro
 | [1152](https://github.com/harvester/docs/pull/1152) | N/A | PR closed |
 | [1151](https://github.com/harvester/docs/pull/1151) | N/A | Not needed |
 | [1150](https://github.com/harvester/docs/pull/1150) | [342](https://github.com/rancher/harvester-product-docs/pull/342) | |
-| [1106](https://github.com/harvester/docs/pull/1106) | | To be |
+| [1106](https://github.com/harvester/docs/pull/1106) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
