@@ -8,7 +8,7 @@ The following table contains information about content added to and excluded fro
 | [1194](https://github.com/harvester/docs/pull/1194) | To be | |
 | [1193](https://github.com/harvester/docs/pull/1193) | | PR Open |
 | [1192](https://github.com/harvester/docs/pull/1192) | | PR Open |
-| [1191](https://github.com/harvester/docs/pull/1191) | | PR Open |
+| [1191](https://github.com/harvester/docs/pull/1191) | To be | |
 | [1190](https://github.com/harvester/docs/pull/1190) | To be | |
 | [1189](https://github.com/harvester/docs/pull/1189) | | PR Open |
 | [1188](https://github.com/harvester/docs/pull/1188) | | PR Open |
