@@ -6,7 +6,7 @@ The following table contains information about content added to and excluded fro
 | [1196](https://github.com/harvester/docs/pull/1196) | To be | |
 | [1195](https://github.com/harvester/docs/pull/1195) | | Draft PR |
 | [1194](https://github.com/harvester/docs/pull/1194) | To be | |
-| [1193](https://github.com/harvester/docs/pull/1193) | | PR Open |
+| [1193](https://github.com/harvester/docs/pull/1193) | To be | |
 | [1192](https://github.com/harvester/docs/pull/1192) | | PR Open |
 | [1191](https://github.com/harvester/docs/pull/1191) | To be | |
 | [1190](https://github.com/harvester/docs/pull/1190) | To be | |
