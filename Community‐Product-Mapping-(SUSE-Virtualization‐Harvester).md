@@ -15,7 +15,7 @@ The following table contains information about content added to and excluded fro
 | [1187](https://github.com/harvester/docs/pull/1187) | | PR Open |
 | [1186](https://github.com/harvester/docs/pull/1186) | | PR Open |
 | [1185](https://github.com/harvester/docs/pull/1185) | To be | |
-| [1184](https://github.com/harvester/docs/pull/1184) | | PR Open |
+| [1184](https://github.com/harvester/docs/pull/1184) | To be | |
 | [1183](https://github.com/harvester/docs/pull/1183) | N/A | PR Closed |
 | [1182](https://github.com/harvester/docs/pull/1182) | | PR Open |
 | [1181](https://github.com/harvester/docs/pull/1181) | To be | |
