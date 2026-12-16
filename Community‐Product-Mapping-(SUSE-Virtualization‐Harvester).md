@@ -33,7 +33,7 @@ The following table contains information about content added to and excluded fro
 | [1169](https://github.com/harvester/docs/pull/1169) | [361](https://github.com/rancher/harvester-product-docs/pull/361) | |
 | [1168](https://github.com/harvester/docs/pull/1168) | | PR Open |
 | [1167](https://github.com/harvester/docs/pull/1167) | | PR Open |
-| [1166](https://github.com/harvester/docs/pull/1166) | | PR Open |
+| [1166](https://github.com/harvester/docs/pull/1166) | To be | |
 | [1165](https://github.com/harvester/docs/pull/1165) | | PR Open |
 | [1164](https://github.com/harvester/docs/pull/1164) | [356](https://github.com/rancher/harvester-product-docs/pull/356) | |
 | [1163](https://github.com/harvester/docs/pull/1163) | To be | |
